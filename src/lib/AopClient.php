@@ -10,8 +10,9 @@ namespace silentlun\alipay\lib;
 use yii\base\Exception;
 use silentlun\alipay\lib\EncryptParseItem;
 use silentlun\alipay\lib\SignData;
+use yii\base\BaseObject;
 
-class AopClient
+class AopClient extends BaseObject
 {
     //应用ID
     public $appId;
